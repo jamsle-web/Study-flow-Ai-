@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow AI",
+  "description": "Learn Smarter. Study Better. Grow Further. Production-ready AI learning platform with AI Tutor, Smart Notes, AI Quizzes, Study Plans, and Progress Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
